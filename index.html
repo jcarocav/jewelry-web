@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcela Alcaíno · Joyas de Autor y orfebrería en Punta Arenas</title>
+  <meta
+    name="description"
+    content="Orfebrería artesanal en Punta Arenas, Magallanes. Joyas de autor en plata 925 y oro 18k, hechas a mano por madre e hija. Piezas únicas inspiradas en la Patagonia. Maipú 851, Punta Arenas."
+  />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="author" content="Marcela Alcaíno" />
+  <meta name="geo.region" content="CL-MA" />
+  <meta name="geo.placename" content="Punta Arenas" />
+  <meta name="geo.position" content="-53.1562232;-70.8993993" />
+
+  <!-- 👉 PENDIENTE: reemplazar por el dominio real cuando se contrate. -->
+  <link rel="canonical" href="https://marcelaalcaino.cl/" />
+
+  <!-- Open Graph — cómo se ve al compartir el link por WhatsApp o Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Marcela Alcaíno · Joyas de Autor" />
+  <meta property="og:title" content="Marcela Alcaíno · Joyas de Autor y orfebrería en Punta Arenas" />
+  <meta property="og:description" content="Joyas de autor en plata y oro, hechas a mano por Marcela Alcaíno junto a su hija en Punta Arenas, Magallanes. Cada pieza es única." />
+  <meta property="og:locale" content="es_CL" />
+  <meta property="og:url" content="https://marcelaalcaino.cl/" />
+  <meta property="og:image" content="https://marcelaalcaino.cl/img/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/svg+xml" href="img/logo-simbolo.svg" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Datos estructurados: es lo que Google usa para armar la ficha del
+       negocio en búsquedas y en el mapa. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "JewelryStore",
+    "@id": "https://marcelaalcaino.cl/#taller",
+    "name": "Marcela Alcaíno · Joyas de Autor",
+    "alternateName": "Marcela Alcaíno Joyas",
+    "founder": { "@type": "Person", "name": "Marcela Alcaíno" },
+    "description": "Taller de orfebrería artesanal de Marcela Alcaíno en Punta Arenas. Joyas de autor en plata 925 y oro 18k, hechas a mano. Cada pieza es única, sin producción en serie.",
+    "url": "https://marcelaalcaino.cl/",
+    "telephone": "+56999054510",
+    "image": "https://marcelaalcaino.cl/img/og-image.png",
+    "logo": "https://marcelaalcaino.cl/img/logo.svg",
+    "priceRange": "$$",
+    "currenciesAccepted": "CLP",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Maipú 851",
+      "addressLocality": "Punta Arenas",
+      "addressRegion": "Magallanes y la Antártica Chilena",
+      "postalCode": "6212741",
+      "addressCountry": "CL"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -53.1562232,
+      "longitude": -70.8993993
+    },
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Región de Magallanes y de la Antártica Chilena"
+    },
+    "sameAs": [
+      "https://www.instagram.com/marcela_alcaino_joyas/",
+      "https://www.facebook.com/maralcainojoyasdeautor/"
+    ],
+    "makesOffer": {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Joyas de autor por encargo",
+        "description": "Diseño y fabricación a mano de piezas únicas en plata 925 y oro 18k."
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ═══ Nav ═══════════════════════════════════════════════════════ -->
+  <header class="nav">
+    <div class="nav__bar">
+      <a href="index.html" class="nav__brand" aria-label="Marcela Alcaíno · Joyas de Autor">
+        <img class="nav__brand-symbol" src="img/logo-simbolo.svg" alt="" />
+        <span class="nav__brand-text">
+          <img class="nav__brand-signature" src="img/logo-firma.svg" alt="Marcela Alcaíno" />
+          <span class="nav__brand-tagline">Joyas de Autor</span>
+        </span>
+        <span class="nav__brand-mobile-text">Marcela Alcaíno · Joyas de Autor</span>
+      </a>
+
+      <nav class="nav__links">
+        <a class="nav__link" href="#piezas">Creaciones</a>
+        <a class="nav__link" href="#muestras">Muestras</a>
+        <a class="nav__link" href="#reconocimientos">Reconocimientos</a>
+        <a class="nav__link" href="#encuentranos">Visítanos</a>
+        <a class="nav__link" href="#comisiones">Contacto</a>
+        <a class="nav__cta" href="#comisiones">Enviar una idea</a>
+      </nav>
+
+      <div class="nav__right" style="display:flex; align-items:center; gap:4px;">
+        <button type="button" class="nav__hamburger nav__mobile-toggle" data-mobile-toggle aria-label="Abrir menú">
+          <svg class="icon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile-menu" data-mobile-menu>
+      <a class="nav__mobile-link" href="#piezas">Creaciones</a>
+      <a class="nav__mobile-link" href="#muestras">Muestras</a>
+      <a class="nav__mobile-link" href="#reconocimientos">Reconocimientos</a>
+      <a class="nav__mobile-link" href="#encuentranos">Visítanos</a>
+      <a class="nav__mobile-link" href="#comisiones">Contacto</a>
+      <a class="nav__mobile-cta" href="#comisiones">Enviar una idea</a>
+    </div>
+  </header>
+
+  <!-- ═══ Hero — imagen de portada con texto sobre fondo oscurecido ═══ -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <img src="img/fachada1.jpg"
+           alt="" />
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+
+    <div class="container hero__content">
+      <p class="hero__label">Orfebrería artesanal · Magallanes, Chile</p>
+
+      <h1 class="hero__heading">
+        Cada pieza,<br />
+        una historia<br />
+        <strong>entre dos manos.</strong>
+      </h1>
+
+      <div class="hero__divider">
+        <svg viewBox="0 0 120 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <line x1="0" y1="8" x2="48" y2="8" stroke="currentColor" stroke-width="0.5" />
+          <line x1="72" y1="8" x2="120" y2="8" stroke="currentColor" stroke-width="0.5" />
+          <circle cx="54" cy="8" r="3" fill="currentColor" />
+          <circle cx="60" cy="5" r="2.5" stroke="currentColor" stroke-width="0.6" fill="none" />
+          <circle cx="66" cy="8" r="3" fill="currentColor" />
+        </svg>
+      </div>
+
+      <p class="hero__subtitle">
+        Madre e hija, orfebres de la Patagonia austral. Cada
+        pieza nace única, trabajada con tiempo y atención.
+        Lo que ves aquí es todo lo que existe.
+      </p>
+
+      <a href="#piezas" class="hero__cta">
+        <span>Ver las piezas</span>
+        <svg class="icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Descubrir</span>
+      <svg class="icon" width="13" height="13" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </section>
+
+  <!-- ═══ Creaciones — collage estilo Pranava Jewels ═══════════════════ -->
+  <section id="piezas" class="collage-section">
+    <div class="container">
+      <div class="collage-section__header reveal">
+        <p class="section-label">Nuestras creaciones</p>
+        <h2 class="collage-section__title">Piezas únicas, hechas a mano.</h2>
+        <div class="section-divider">
+          <svg viewBox="0 0 480 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+            <line x1="0" y1="26" x2="188" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <line x1="292" y1="26" x2="480" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <circle cx="234" cy="40" r="2.8" fill="currentColor" />
+            <circle cx="240" cy="43" r="2.8" fill="currentColor" />
+            <circle cx="246" cy="40" r="2.8" fill="currentColor" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="collage__tabs" role="tablist" aria-label="Filtrar por categoría">
+        <button type="button" class="collage__tab is-active" data-collage-tab="todos">Todas</button>
+        <button type="button" class="collage__tab" data-collage-tab="anillos">Anillos</button>
+        <button type="button" class="collage__tab" data-collage-tab="collares">Collares</button>
+        <button type="button" class="collage__tab" data-collage-tab="aros">Aros</button>
+      </div>
+
+      <div class="collage__grid" data-collage-grid></div>
+
+      <p class="collage__notice">
+        Todas las piezas son únicas y están fabricadas a mano por nosotras — no contamos con stock
+        adicional. Si te interesa alguna, <a href="#comisiones">escríbenos para consultarla</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══ Muestras y colecciones ═══════════════════════════════════════ -->
+  <section id="muestras" class="muestras" data-muestras-section>
+    <div class="container">
+      <div class="muestras__header reveal">
+        <p class="section-label">Muestras y colecciones</p>
+        <h2 class="muestras__title">Una tradición que no se detiene</h2>
+        <div class="section-divider">
+          <svg viewBox="0 0 480 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+            <line x1="0" y1="26" x2="188" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <line x1="292" y1="26" x2="480" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <circle cx="234" cy="40" r="2.8" fill="currentColor" />
+            <circle cx="240" cy="43" r="2.8" fill="currentColor" />
+            <circle cx="246" cy="40" r="2.8" fill="currentColor" />
+          </svg>
+        </div>
+        <p class="muestras__intro">
+          La joyería austral no nació en un taller: nació en el territorio. Los pueblos
+          que habitaron Magallanes trabajaron el metal, la concha y la piedra mucho antes
+          de que existiera Punta Arenas, y ese oficio nunca se interrumpió del todo —
+          fue pasando de mano en mano, sobreviviendo al viento, a la distancia y al olvido.
+          Cada muestra que sigue es un tramo de ese camino: el trabajo de un taller del
+          fin del mundo que se ha presentado en ferias, museos y colecciones dentro y
+          fuera de Chile.
+        </p>
+      </div>
+
+      <div class="muestras__lista" data-muestras></div>
+    </div>
+  </section>
+
+  <!-- ═══ Del taller a la Antártica ════════════════════════════════════ -->
+  <section id="antartica" class="antartica" data-antartica>
+    <div class="container antartica__grid">
+      <div class="antartica__texto reveal">
+        <p class="section-label section-label--invert" data-ant-etiqueta></p>
+        <h2 class="antartica__titulo" data-ant-titulo></h2>
+        <p class="antartica__descripcion" data-ant-texto></p>
+
+        <div class="antartica__reconocimiento">
+          <span class="antartica__year" data-ant-year></span>
+          <p class="antartica__premio" data-ant-reconocimiento></p>
+          <p class="antartica__institucion" data-ant-institucion></p>
+        </div>
+      </div>
+
+      <div class="antartica__media reveal">
+        <img data-ant-foto src="" alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Premios y reconocimientos ════════════════════════════════════ -->
+  <section id="reconocimientos" class="awards" data-awards-section>
+    <div class="container">
+      <div class="awards__header reveal">
+        <p class="section-label">Trayectoria</p>
+        <h2 class="awards__title">Premios y reconocimientos</h2>
+        <div class="section-divider">
+          <svg viewBox="0 0 480 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+            <line x1="0" y1="26" x2="188" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <line x1="292" y1="26" x2="480" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <circle cx="234" cy="40" r="2.8" fill="currentColor" />
+            <circle cx="240" cy="43" r="2.8" fill="currentColor" />
+            <circle cx="246" cy="40" r="2.8" fill="currentColor" />
+          </svg>
+        </div>
+        <p class="awards__intro">
+          Un trabajo reconocido dentro y fuera de Magallanes — en ferias, muestras y
+          distinciones que respaldan el oficio.
+        </p>
+      </div>
+
+      <div class="awards__grid" data-awards-grid></div>
+    </div>
+  </section>
+
+  <!-- ═══ Comisiones ════════════════════════════════════════════════ -->
+  <section id="comisiones" class="commission texture-carbon">
+    <div class="commission__decor commission__decor--notro" aria-hidden="true">
+      <svg viewBox="0 0 100 90" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+        <line x1="50" y1="85" x2="50" y2="45" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
+        <path d="M50,60 Q35,52 28,38" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" fill="none" />
+        <path d="M50,55 Q65,47 72,33" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" fill="none" />
+        <ellipse cx="38" cy="68" rx="9" ry="4" stroke="currentColor" stroke-width="0.5" transform="rotate(-25 38 68)" />
+        <ellipse cx="62" cy="65" rx="9" ry="4" stroke="currentColor" stroke-width="0.5" transform="rotate(25 62 65)" />
+      </svg>
+    </div>
+    <div class="commission__decor commission__decor--lenga" aria-hidden="true">
+      <svg viewBox="0 0 130 160" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+        <path d="M15,150 Q28,120 38,95 Q50,68 62,40 Q70,22 78,8" stroke="currentColor" stroke-width="1" stroke-linecap="round" fill="none" />
+      </svg>
+    </div>
+
+    <div class="container commission__content reveal">
+      <p class="commission__label">Encargos personalizados</p>
+      <h2 class="commission__heading">¿Tienes una idea en mente?</h2>
+      <div class="commission__divider">
+        <svg viewBox="0 0 120 16" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <line x1="0" y1="8" x2="48" y2="8" stroke="currentColor" stroke-width="0.5" />
+          <line x1="72" y1="8" x2="120" y2="8" stroke="currentColor" stroke-width="0.5" />
+          <circle cx="54" cy="8" r="3" fill="currentColor" />
+          <circle cx="66" cy="8" r="3" fill="currentColor" />
+        </svg>
+      </div>
+      <p class="commission__body">
+        No fabricamos en serie, pero sí recibimos ideas. Si tienes en mente
+        una pieza especial — un anillo, un regalo, algo para recordar un lugar
+        o un momento — escríbenos. Nos encanta escuchar, y cuando el proyecto
+        es el adecuado, colaboramos contigo desde el boceto.
+      </p>
+      <a href="mailto:contacto@marcelaalcaino.cl" class="commission__mail-btn">
+        <svg class="icon" width="14" height="14" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2 7 12 13 22 7"/></svg>
+        <span>contacto@marcelaalcaino.cl</span>
+      </a>
+      <p class="commission__note">Respondemos dentro de 2 a 5 días hábiles.</p>
+    </div>
+  </section>
+
+  <!-- ═══ Encuéntranos aquí — mapa interactivo ══════════════════════════ -->
+  <section id="encuentranos" class="find-us">
+    <div class="container">
+      <div class="find-us__header reveal">
+        <p class="section-label">Visítanos</p>
+        <h2 class="find-us__title">Encuéntranos aquí</h2>
+        <div class="section-divider">
+          <svg viewBox="0 0 480 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+            <line x1="0" y1="26" x2="188" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <line x1="292" y1="26" x2="480" y2="26" stroke="currentColor" stroke-width="0.5" />
+            <circle cx="234" cy="40" r="2.8" fill="currentColor" />
+            <circle cx="240" cy="43" r="2.8" fill="currentColor" />
+            <circle cx="246" cy="40" r="2.8" fill="currentColor" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="find-us__grid reveal">
+        <!-- Columna de datos -->
+        <div class="find-us__info">
+          <div class="find-us__block">
+            <p class="find-us__label">Dirección</p>
+            <p class="find-us__address" data-address></p>
+            <p class="find-us__city" data-city></p>
+          </div>
+
+          <div class="find-us__block" data-hours-block>
+            <p class="find-us__label">Horario de atención</p>
+            <ul class="find-us__hours" data-hours></ul>
+          </div>
+
+          <div class="find-us__block">
+            <p class="find-us__label">Contacto</p>
+            <a class="find-us__contact" data-find-whatsapp target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.36.101 11.943c0 2.105.549 4.16 1.595 5.972L0 24l6.243-1.634a11.9 11.9 0 005.802 1.478h.005c6.581 0 11.94-5.36 11.943-11.943a11.86 11.86 0 00-3.473-8.452zM12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.234c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 012.893 6.993c-.003 5.45-4.436 9.884-9.885 9.884z"/>
+              </svg>
+              <span data-whatsapp-label></span>
+            </a>
+          </div>
+
+          <a class="find-us__cta" data-directions target="_blank" rel="noopener noreferrer">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Llévame para allá</span>
+          </a>
+        </div>
+
+        <!-- Mapa interactivo (se puede arrastrar y hacer zoom) -->
+        <div class="find-us__map">
+          <iframe
+            data-map
+            title="Mapa con la ubicación del taller"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Footer ════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__decor" aria-hidden="true">
+        <svg viewBox="0 0 100 90" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;display:block;">
+          <line x1="50" y1="85" x2="50" y2="45" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
+          <path d="M50,60 Q35,52 28,38" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" fill="none" />
+          <path d="M50,55 Q65,47 72,33" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" fill="none" />
+        </svg>
+      </div>
+
+      <div>
+        <img class="footer__logo" src="img/logo.svg"
+             alt="Marcela Alcaíno · Joyas de Autor" />
+        <p class="footer__tagline">Joyas de Autor · Punta Arenas</p>
+      </div>
+
+      <div class="footer__links">
+        <a class="footer__link" data-footer-whatsapp target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13" aria-hidden="true">
+            <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.36.101 11.943c0 2.105.549 4.16 1.595 5.972L0 24l6.243-1.634a11.9 11.9 0 005.802 1.478h.005c6.581 0 11.94-5.36 11.943-11.943a11.86 11.86 0 00-3.473-8.452zM12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.234c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 012.893 6.993c-.003 5.45-4.436 9.884-9.885 9.884z"/>
+          </svg>
+          <span data-footer-whatsapp-label></span>
+        </a>
+        <span class="footer__sep">·</span>
+        <a class="footer__link" href="#encuentranos">
+          <svg class="icon" width="13" height="13" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Maipú 851, Punta Arenas</span>
+        </a>
+      </div>
+
+      <!-- Redes sociales -->
+      <div class="footer__social">
+        <a class="footer__social-btn" data-footer-instagram target="_blank" rel="noopener noreferrer"
+           aria-label="Síguenos en Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+               stroke-linecap="round" stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <line x1="17.5" y1="6.5" x2="17.5" y2="6.501"/>
+          </svg>
+        </a>
+        <a class="footer__social-btn" data-footer-facebook target="_blank" rel="noopener noreferrer"
+           aria-label="Síguenos en Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+            <path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.77-3.91 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer__divider">
+        <svg viewBox="0 0 480 52" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+          <line x1="0" y1="26" x2="188" y2="26" stroke="currentColor" stroke-width="0.5" />
+          <line x1="292" y1="26" x2="480" y2="26" stroke="currentColor" stroke-width="0.5" />
+        </svg>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__location">Maipú 851 · Punta Arenas, Magallanes · Chile</p>
+        <p class="footer__copyright">© <span data-year></span> Marcela Alcaíno · Joyas de Autor. Piezas únicas, hechas a mano.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ Botón flotante de WhatsApp ═══════════════════════════════════ -->
+  <a class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp"
+     href="https://wa.me/56999054510?text=%C2%A1Hola!%20Vi%20el%20sitio%20de%20Taller%20Austral%20y%20quisiera%20consultar%20por%20una%20pieza.">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.148.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.36.101 11.943c0 2.105.549 4.16 1.595 5.972L0 24l6.243-1.634a11.9 11.9 0 005.802 1.478h.005c6.581 0 11.94-5.36 11.943-11.943a11.86 11.86 0 00-3.473-8.452zM12.05 21.785h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.234c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.82 9.82 0 012.893 6.993c-.003 5.45-4.436 9.884-9.885 9.884z"/>
+    </svg>
+  </a>
+
+  <!-- ═══ Aviso de privacidad ═══════════════════════════════════════════ -->
+  <div class="privacy-notice" data-privacy-notice role="dialog" aria-label="Aviso de privacidad">
+    <p>
+      Usamos la información que nos compartas (por ejemplo, al escribirnos por
+      WhatsApp o correo) únicamente para responder tu consulta. No la
+      compartimos con terceros ni la usamos con otro fin.
+    </p>
+    <button type="button" class="privacy-notice__close" data-privacy-close aria-label="Cerrar aviso">
+      <svg class="icon" width="18" height="18" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/collage.js"></script>
+  <script src="js/muestras.js"></script>
+  <script src="js/awards.js"></script>
+  <script src="js/find-us.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.querySelector('[data-year]').textContent = new Date().getFullYear();</script>
+</body>
+</html>
